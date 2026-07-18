@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Image Gallery App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { background: #fafafa; margin: 0; font-family: sans-serif; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; padding: 20px; }
+.gallery img { width: 100%; border-radius: 10px; }
+.ad { margin: 20px; background: #eee; padding: 10px; text-align: center; }
+</style>
+</head>
+<body>
+<h2 style="text-align:center;">画像ギャラリー</h2>
+<div class="gallery">
+<img src="https://picsum.photos/300?random=1">
+<img src="https://picsum.photos/300?random=2">
+<img src="https://picsum.photos/300?random=3">
+<img src="https://picsum.photos/300?random=4">
+</div>
+<div class="ad">広告枠（AdSenseコードをここに貼る）</div>
+</body>
+</html>
